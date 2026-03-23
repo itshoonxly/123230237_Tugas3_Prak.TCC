@@ -1,0 +1,112 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffe9f3);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  color: #5a4a52;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff0f6;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(255, 182, 193, 0.4);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #f5c6d6;
+  font-size: 14px;
+  background: #fff;
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #56ba98;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #377862;
+}
+
+.notes-section h3 {
+  margin-bottom: 10px;
+}
+
+.notes-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.note-item {
+  background: #fff0f6;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(255, 182, 193, 0.3);
+}
+
+.note-item h4 {
+  margin: 0;
+  color: #d63384;
+}
+
+.note-item p {
+  margin: 8px 0;
+}
+
+.note-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.note-actions button {
+  flex: 1;
+  font-size: 13px;
+  padding: 6px;
+}
+
+
+.edit {
+  background: #8CC7C4;
+}
+
+.edit:hover {
+  background: #468c89;
+}
+
+
+.delete {
+  background: #bd342b;
+}
+
+.delete:hover {
+  background: #9B0F06;
+}
