@@ -1,13 +1,10 @@
 const mysql = require("mysql2");
 
 const db = mysql.createConnection({
-  host: "34.10.95.5",
-  user: "notes_user",
-  password: "Notes-237", 
-  database: "notes_db",
-  ssl: {
-    rejectUnauthorized: false
-  }
+  host: "34.172.113.167",
+  user: "admin",
+  password: "mypassword",
+  database: "notes_123230237",
 });
 
 db.connect((err) => {
